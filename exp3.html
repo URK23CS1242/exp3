@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TinyToys - Online Toy Store</title>
+  <style>
+    /* Reset */
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif;}
+
+    body {background: #fdfdfd; color: #333;}
+
+    /* Header */
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 2rem; background: #ffcc70; box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky; top: 0; z-index: 1000;
+    }
+    .logo {
+      font-size: 1.8rem; font-weight: bold; color: #ff5733;
+    }
+    nav ul {
+      display: flex; list-style: none; gap: 1.5rem;
+    }
+    nav a {
+      text-decoration: none; color: #333; font-weight: 500;
+    }
+    nav a:hover {color: #ff5733;}
+
+    .search-box input {
+      padding: 0.5rem 1rem; border-radius: 20px; border: 1px solid #ccc; outline: none;
+    }
+
+    /* Banner */
+    .banner img {
+      width: 100%; height: 400px; object-fit: cover;
+    }
+
+    /* Welcome */
+    .welcome {
+      text-align: center; padding: 3rem 2rem;
+    }
+    .welcome h1 {font-size: 2.5rem; color: #ff5733;}
+    .welcome p {max-width: 700px; margin: 1rem auto; font-size: 1.1rem; line-height: 1.6;}
+
+    /* Gallery */
+    .gallery {
+      display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 1.5rem; padding: 2rem;
+    }
+    .gallery-item {
+      position: relative; height: 250px; border-radius: 15px; overflow: hidden;
+      background-size: cover; background-position: center; cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .gallery-item:hover {transform: scale(1.05);}
+    .caption {
+      position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.6);
+      color: #fff; text-align: center; padding: 0.8rem; font-size: 1.2rem;
+    }
+
+    /* Content Sections */
+    .content-section {
+      display: flex; align-items: center; gap: 2rem;
+      padding: 3rem 2rem; max-width: 1100px; margin: auto;
+    }
+    .content-section.reverse {flex-direction: row-reverse;}
+    .content-section img {
+      width: 45%; border-radius: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .content-section .text {flex: 1;}
+    .content-section h2 {color: #ff5733; margin-bottom: 1rem;}
+    .content-section p {font-size: 1.1rem; line-height: 1.6;}
+
+    /* CTA Button */
+    .btn {
+      display: inline-block; margin-top: 1rem; padding: 0.8rem 1.5rem;
+      background: #ff5733; color: #fff; border-radius: 30px; text-decoration: none;
+      font-weight: bold; transition: background 0.3s;
+    }
+    .btn:hover {background: #e03e1d;}
+
+    /* Footer */
+    footer {
+      background: #ffcc70; text-align: center; padding: 1.5rem; margin-top: 3rem;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">TinyToys</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search toys..." />
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <img src="https://tingleygardencentre.co.uk/wp-content/uploads/2023/05/Tingley_Garden_Centre_Toy_Shop.jpg" alt="Banner">
+  </section>
+
+  <!-- Welcome -->
+  <section class="welcome">
+    <h1>Welcome to TinyToys</h1>
+    <p>Your one-stop shop for fun, educational, and safe toys for kids of all ages. Discover our wide range of colorful and engaging toys today!</p>
+    <a href="#" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="gallery-item" style="background-image: url('https://media.istockphoto.com/id/1369615949/photo/teddy-bear-family-portrait.jpg?s=612x612&w=0&k=20&c=Y-Vw6M8A_62JoHQ8GOweIaFhaYq-tTIoSYwYaqUVeto=');">
+      <div class="caption">Soft Toys</div>
+    </div>
+    <div class="gallery-item" style="background-image: url('https://www.shutterstock.com/shutterstock/photos/2078875312/display_1500/stock-photo-funny-surprised-little-girl-lying-in-the-chaos-of-toys-kid-s-face-surrounded-by-building-blocks-2078875312.jpg');">
+      <div class="caption">Educational Toys</div>
+    </div>
+    <div class="gallery-item" style="background-image: url('https://todaysparent.mblycdn.com/uploads/tp/2024/03/Screenshot-2023-08-08-at-10.49.13-AM.png');">
+      <div class="caption">Outdoor Toys</div>
+    </div>
+  </section>
+
+  <!-- Content Sections -->
+  <section class="content-section">
+    <img src="https://image1.jdomni.in/groups/29072023/60/0A/6E/E2932C650FCF4756623BB81500_1690616981661.jpg?fit=inside|500:500" alt="Quality Toys">
+    <div class="text">
+      <h2>Top Quality & Safe</h2>
+      <p>All our toys are made from non-toxic, eco-friendly materials and are thoroughly quality checked to ensure your child’s safety and enjoyment.</p>
+    </div>
+  </section>
+
+  <section class="content-section reverse">
+    <div class="text">
+      <h2>Fast & Free Delivery</h2>
+      <p>Enjoy fast and free doorstep delivery on all orders. Our reliable logistics ensures your child’s happiness is never delayed.</p>
+    </div>
+    <img src="https://thumbs.dreamstime.com/b/fast-free-delivery-shipping-home-express-service-quick-car-truck-badge-mail-courier-parcel-shipment-cargo-food-380517919.jpg" alt="Delivery">
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 TinyToys. All rights reserved. | Designed for demo purposes</p>
+  </footer>
+
+</body>
+</html>
